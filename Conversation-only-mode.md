@@ -1,0 +1,20 @@
+仅对话模式
+======
+
+如果使用 OptiKey 仅仅是为了发音和对话，可以在全屏模式下使用简化版的 OptiKey，该模式下只会显示你需要用到的按键：
+
+1. 打开管理控制台（在 OptiKey 窗口下，快捷键 ALT + M）。
+
+2. 选择顶部的 “视觉（Visuals）” 标签。
+
+  [Change the keyboard set from the Management Console](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Management_Console_Visual_Numbered.png)
+
+3. 勾选 “仅对话模式（Conversation only mode）” ：
+  ![在管理控制台里修改键盘设置](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Management_Console_Visual_Numbered.png)
+
+4. 点击底部确认按钮保存你的修改：
+  ![仅对话模式键盘](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Keyboard_Alpha_Speech_Only.png)
+
+*查阅 [视觉设置](https://github.com/jobbole/OptiKeyWiki-ZH/wiki/Visual-settings) 了解更多视图设置方面的信息*
+
+

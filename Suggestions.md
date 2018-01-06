@@ -1,0 +1,12 @@
+建议
+======
+
+每键入单词中的一个字母或完成一次多键选择输入（multi-key selection）时（参见 [多键选择](https://github.com/jobbole/OptiKeyWiki-ZH/wiki/User-Guide#multi-key-selection)），OptiKey 会在提示框（scratchpad）上方列出自动联想的单词。你可以用向前和向后键滚动选择联想词：
+
+![Previous suggestions key](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Key_Previous_Suggestions_Up.png)
+
+![Next suggestions key](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Key_Next_Suggestions_Up.png)
+
+选择一个联想词补全正在键入的单词，或者用选中的联想词替换掉多键选择（multi-key selection）当前匹配的词。
+
+![Selecting a suggestion](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Selecting_A_Suggestions.png)
