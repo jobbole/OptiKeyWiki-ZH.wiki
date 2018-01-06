@@ -41,7 +41,7 @@ OptiKey 支持 Microsoft SAPI 语音，可以安装各种 Windows 语言包及�
 
 ---
 
-**免费的英国男性发音 'Rich'**
+**免费的英国男性发音 "Rich" **
 
  英国配音演员 Rich 为 OptiKey 制作了免费语音库，并放在 ModelTalker.org 上供下载使用(具体可以参看[语音库](https://github.com/OptiKey/OptiKey/wiki/Voice-banking))。
 

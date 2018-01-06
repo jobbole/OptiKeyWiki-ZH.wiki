@@ -32,7 +32,7 @@ OptiKey 支持 Presage 引擎，一个优秀且免费的第三方应用程序，
                "cu", then the word "cub" will not offered as a
                suggestion, because the completion's length is only one
                character long. Tokens "curb" or "cube" or "cubicle" or
-               "cucumber” will however be offered, because these
+               "cucumber" will however be offered, because these
                words' completions are at least 2 characters long.
         -->
         <GREEDY_SUGGESTION_THRESHOLD>0</GREEDY_SUGGESTION_THRESHOLD>
