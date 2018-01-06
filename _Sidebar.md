@@ -6,9 +6,9 @@
 
 **[资助项目](https://github.com/jobbole/OptiKeyWiki-ZH/wiki/Support-the-project)**
 
-**[眼动仪支持](https://github.com/OptiKey/OptiKey/wiki/Supported-eye-trackers)**
+**[眼动仪支持](https://github.com/jobbole/OptiKeyWiki-ZH/wiki/Supported-eye-trackers)**
 
-**[语言支持](https://github.com/OptiKey/OptiKey/wiki/Supported-languages)**
+**[语言支持](https://github.com/jobbole/OptiKeyWiki-ZH/wiki/Supported-languages)**
 
 **[视频](https://github.com/jobbole/OptiKeyWiki-ZH/wiki/Videos)**
 
