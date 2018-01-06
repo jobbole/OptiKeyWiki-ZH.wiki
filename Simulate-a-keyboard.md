@@ -4,7 +4,7 @@ OptiKey 除了在 “对话（Conversation）” 模式下有些特殊外，其�
 
 1.  注视你想开始输入的应用，比如你想键入字母到微软的 Word，又或者在 Gmail 里写封邮件。你也可以用鼠标选中应用程序，将其激话到前台，或者用 OptiKey 模拟鼠标选中（详情请参看 ['模拟鼠标'](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/%E6%A8%A1%E6%8B%9F%E9%BC%A0%E6%A0%87.md)）。
 
-2. 通过选中 OptiKey 中的按键来键入字母和单词。当你选取对应的按键，它会同时出现在提示框（scratchpad）和你选中的应用中。利用回删键（BackOne）和清空键（BackMany）可以删除错误（详情请参看 ['Type your first word'](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Type%20your%20first%20word.md)）。
+2. 通过选中 OptiKey 中的按键来键入字母和单词。当你选取对应的按键，它会同时出现在提示框（scratchpad）和你选中的应用中。利用回删键（BackOne）和清空键（BackMany）可以删除错误（详情请参看 ['输入第一个单词'](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Type%20your%20first%20word.md)）。
 
 ![Simulating a physical keyboard to type into Microsoft Word](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Typing_Into_Word.png)
 

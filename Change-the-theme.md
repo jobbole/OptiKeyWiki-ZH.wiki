@@ -5,8 +5,6 @@
 
 2. 选取顶部的 “视觉（Visuals）” 标签。
 
-3. Change the 'Theme'.
-
 3. 修改 ”主题（Theme）“。
 ![Change the theme from the Management Console](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Management_Console_Visual_Numbered.png)
 

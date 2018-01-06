@@ -25,7 +25,7 @@
 
 注意：当你的目光返回到一个未完成的定位上，还会有一个初始的 “锁定时间”（时间长度由 “锁定按键定位的时间（Key fixation time to lock-on (ms)' setting）” 来决定）。在锁定期间，这个定位可能会因为超时而被丢弃掉。
 
-8. 点选择的来源：当模拟一个物理鼠标时，这个方法被用来选择一个点（查看 “[模拟一个物理鼠标](https://github.com/jobbole/OptiKeyWiki-ZH/wiki/User-Guide#simulate-a-physical-mouse) ” 获取更多信息）。可能的方法有定位、键盘按键和鼠标按键。这个例子中来源就是定位方法。
+8. 点选择的来源：当模拟一个物理鼠标时，这个方法被用来选择一个点（查看 “[模拟鼠标](https://github.com/jobbole/OptiKeyWiki-ZH/wiki/User-Guide#simulate-a-physical-mouse) ” 获取更多信息）。可能的方法有定位、键盘按键和鼠标按键。这个例子中来源就是定位方法。
 
 9. 锁定定位点的时间（毫秒）：在 “点选择来源（Point selection source）” 是 “定位（Fixations）” 时，这个设定表明在定位开始前，你要注视多长时间在一个点上（通过你选择的 “来源（Source）”，比如使用眼动仪时观看屏幕上一个点）。在开始定位屏幕上的一块区域之前，需要经过一个刻意设计的锁定延迟时间。如果没有一个锁点时间，只要你注视到屏幕上的任一点，点选择就开始了，这让点选择很难操作。
 

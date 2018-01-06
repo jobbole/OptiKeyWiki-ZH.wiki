@@ -41,7 +41,7 @@
 
 * [视觉设置](https://github.com/jobbole/OptiKeyWiki-ZH/wiki/Visual-settings) 
 * [声音设置](https://github.com/jobbole/OptiKeyWiki-ZH/wiki/Sound-settings)
-* [词语设置](https://github.com/jobbole/OptiKeyWiki-ZH/wiki/Word-settings)
+* [单词设置](https://github.com/jobbole/OptiKeyWiki-ZH/wiki/Word-settings)
 * [定点和选择设定](https://github.com/jobbole/OptiKeyWiki-ZH/wiki/Pointing-%26-selecting-settings)
 * [词典管理](https://github.com/jobbole/OptiKeyWiki-ZH/wiki/Dictionary-management)
 * [其他设置](https://github.com/jobbole/OptiKeyWiki-ZH/wiki/Other-settings)

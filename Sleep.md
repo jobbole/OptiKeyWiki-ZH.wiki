@@ -18,4 +18,4 @@
 ![Sleep key up](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Key_Sleep_Locked_Down.png)
  ⇨
 ![Sleep key up](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Key_Sleep_Up.png)
-etc
+

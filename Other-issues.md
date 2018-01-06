@@ -7,9 +7,9 @@
 
 1. 日志。开发人员需要日志。首先你需要开启“调试模式（Debugging mode）”（在激活 OptiKey 的情况下按下 ALT + M 打开管理控制台，它在“其他（Other）”标签页中）。打开这个设置，然后重复你之前遇到意外、程序崩溃或者其他什么问题时的所有操作，然后关闭 OptiKey。日志文件保存在一个你个人的特殊目录中。在 Windows 系统中该目录位于（打开文件资源管理器并找到这个目录）：
 
-**C:\Users\你的用户名\AppData\Roaming\JuliusSweetland\Logs**
+	**C:\Users\你的用户名\AppData\Roaming\JuliusSweetland\Logs**
 
-拿到最新的日志文件（文件的修改日期应该是最近的）然后把它作为附件发送到 [optikeyfeedback@gmail.com](mailto:optikeyfeedback@gmail.com)，不过别急着发送！我还需要……
+	拿到最新的日志文件（文件的修改日期应该是最近的）然后把它作为附件发送到 [optikeyfeedback@gmail.com](mailto:optikeyfeedback@gmail.com)，不过别急着发送！我还需要……
 
 2. 简短地描述在问题发生时你正在做什么。
 

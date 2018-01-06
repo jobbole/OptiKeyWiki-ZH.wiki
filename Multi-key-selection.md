@@ -53,4 +53,4 @@ Optikey 能够一次性录入整个单词（或短语），而不需要逐字输
 
 3. 停在最后一个字母 （“y”）上完成选择，以标识录入完成。匹配的单词和短语将通过自动匹配并将最优的选择输出在提示框上（剩下的拼写建议会显示在提示框的顶部）。
 
-*注意：Optikey只能够在它的字典中找到多键选择的词库 —— 关于如何增加和删除单词和短语，请查看 [改变和编辑字典]https://github.com/jobbole/OptiKeyWiki-ZH/wiki/User-Guide##changing-and-editing-the-dictionary) 部分。*
+*注意：Optikey只能够在它的字典中找到多键选择的词库 —— 关于如何增加和删除单词和短语，请查看 [改变和编辑字典](https://github.com/jobbole/OptiKeyWiki-ZH/wiki/User-Guide##changing-and-editing-the-dictionary) 部分。*

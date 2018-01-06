@@ -6,6 +6,7 @@
 **数字和符号键盘**
 
 要打开 “数字和符号(Numbers & Symbols)” 键盘，直接从主 “字母(Alpha) 键盘中选择 “数字和符号(Numbers & Symbols)” 键。
+
 ![Symbols key](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Key_Symbols_Up.png)
 
 或者从菜单键选择 “数字和字符(Numbers & Symbols)” 键：
@@ -17,8 +18,6 @@
     ![Menu keyboard with numbers](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Keyboard_Menu_Numbered.png)
 
 "数字和符号(Numbers & Symbols)” 键盘：
-
-![](Numbers, symbols & diacritics/Keyboard_Symbols_1of3.png)
 
 ![Symbols keyboard 1 of 3](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Keyboard_Symbols_1of3.png)
 ![Symbols keyboard 2 of 3](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Keyboard_Symbols_2of3.png)

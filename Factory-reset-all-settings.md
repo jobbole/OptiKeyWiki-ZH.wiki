@@ -1,4 +1,4 @@
-重置所有配置
+恢复缺省配置
 ======
 
 如果你想将 OptiKey 恢复到安装它的初始状态（所有设置都重置为初始值），在当前用户的应用程序数据目录（C:\Users\YOUR_USER_NAME\AppData\Roaming\JuliusSweetland）下删除所有以 “OptiKey.exe_” 开头的目录。

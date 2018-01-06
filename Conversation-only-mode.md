@@ -7,7 +7,7 @@
 
 2. 选择顶部的 “视觉（Visuals）” 标签。
 
-  [Change the keyboard set from the Management Console](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Management_Console_Visual_Numbered.png)
+  ![Change the keyboard set from the Management Console](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Management_Console_Visual_Numbered.png)
 
 3. 勾选 “仅对话模式（Conversation only mode）” ：
   ![在管理控制台里修改键盘设置](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Management_Console_Visual_Numbered.png)
